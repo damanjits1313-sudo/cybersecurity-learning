@@ -1,0 +1,27 @@
+today i learn about networks,
+3 types of networks optic fiber- light pulse, coax cable- elctric pulse and wireless- radio frequency
+  i learn kb, mb, gb, tb
+    bandwidth and throughput
+    today i learn commands promt: ping 8.8.8.8 and ipconfig in windows
+      my network diagram looks like mobile, laptop, tv > wifi> router/isp > internet
+        i learn layer 1 physical layer devices- modem and hub
+        layer 2 datalink layer- switch
+        layer 3 network layer- multi switch and router
+        firewalls works at layer 2,3,4 and 7. two types via stateless- firewall will examine every packet and via statefull- only examine packets that sate the connection bbetween packets dosent allow outside networks to initiate a connection
+        packets are sent- witha header- payload and a footer
+        switches connected devices withina LAN
+        routers connect devices to internet
+        Intrution detection system (IDS)- it detects intrution 3 types - signature based:evalutes traffic for known viruses and walwares, anomaly based: evaluates suspicious changes, policy based: evaluates described security policies
+        osi model: A P S T N D P
+          Intrution prevention system IPS: it stops the intrution and block the ip, terminate the network session, redirect the attack
+            best place to put a ISP is between the router and the desitantion network
+            load balancer: distribute requests in the server to avoid overload
+              proxy server: appliances that requests resources on behalf of client machines
+              vpn: site to site, remote access, host to host
+              vnp protocols: IPsec works at layer 3 and above, TLS transport layer security protocol, SSL Secure socket layer protocol
+                NIC network interface controller: it is hoe devices connect to the internet
+                at layer 1 nic decides how network data traffic will be convereted into bit and into electrical signal, at leyer 2 it defines function which network protocols to be used 
+                  TACACS and RADIUS two encyption remote access encryption services that provide acess to remote users to autorized networks, both AAA protocol
+                    DHCP: Dynamic host configuration protocol, IP: internet protocol, 
+static dhcp: iser has to define and update ip address everytime, dynamic: ip addressing is automatic
+  DNS domain name system: is a process that maps human friendly names to ip adresses 
